@@ -1,0 +1,9 @@
+check
+--layout
+{in}/layout.csv
+--items
+{in}/items.csv
+--slots
+{in}/current_slots.csv
+--orders
+{in}/orders.csv

@@ -1,0 +1,6 @@
+location_id,aisle,bay,zone
+A01-B01,1,1,AMB
+A01-B02,1,2,AMB
+A02-B01,2,1,AMB
+A02-B02,2,2,AMB
+A03-B01,3,1,COLD

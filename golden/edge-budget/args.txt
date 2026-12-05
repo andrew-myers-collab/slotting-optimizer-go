@@ -1,0 +1,17 @@
+optimize
+--layout
+{in}/layout.csv
+--items
+{in}/items.csv
+--slots
+{in}/current_slots.csv
+--orders
+{in}/orders.csv
+--out
+{out}
+--max-moves
+1
+--train-share
+0.5
+--pitch-cm
+300

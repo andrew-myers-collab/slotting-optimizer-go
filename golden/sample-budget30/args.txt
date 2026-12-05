@@ -1,0 +1,13 @@
+optimize
+--layout
+{samples}/layout.csv
+--items
+{samples}/items.csv
+--slots
+{samples}/current_slots.csv
+--orders
+{samples}/orders.csv
+--out
+{out}
+--max-moves
+30

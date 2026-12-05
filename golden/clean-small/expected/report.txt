@@ -1,0 +1,16 @@
+Full plan (SLT010 turnover + SLT011 swap refinement)
+Parameters: pitch 400 cm, bay 120 cm, front 300 cm, train share 0.7
+Travel model: return routing from the dock (0,0) along the front cross aisle: distance = 2*X + 2*sum(deepest y per visited aisle)
+Checks:
+Simulation (holdout orders were not used by the optimizer):
+  set      orders  before m/order  after m/order  reduction %
+  train         7           31.26          14.51         53.6
+  holdout       3           27.47          15.33         44.2
+Moved items: 8
+Swap refinement passes: 1
+Largest moves by train_lines:
+  DEMO-1001   A03-B04 -> A01-B01  lines    5  TURNOVER
+  DEMO-1002   A03-B03 -> A01-B02  lines    3  TURNOVER
+  DEMO-1005   A03-B01 -> A01-B03  lines    1  TURNOVER
+  DEMO-1007   A02-B04 -> A01-B04  lines    1  TURNOVER
+  DEMO-1009   A04-B02 -> A04-B01  lines    1  TURNOVER

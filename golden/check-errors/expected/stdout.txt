@@ -1,0 +1,9 @@
+SLT001 WARNING: COLD item DEMO-4003 is on AMB location A02-B02 (the optimizer fixes it)
+SLT002 ERROR: location A01-B01 holds 2 items: DEMO-4002, DEMO-4001
+SLT003 WARNING: 1 order line(s) with unknown item skipped: DEMO-7777
+SLT004 ERROR: zone COLD: 2 non-locked items but only 1 free locations
+SLT005 ERROR: locked item DEMO-4005 has no current slot
+SLT006 WARNING: item DEMO-4004 has no current slot (unslotted)
+SLT006 WARNING: item DEMO-4006 has no current slot (unslotted)
+SLT007 ERROR: item DEMO-4006 is on location Z99-B99, which is not in the layout
+4 error(s), 4 warning(s)

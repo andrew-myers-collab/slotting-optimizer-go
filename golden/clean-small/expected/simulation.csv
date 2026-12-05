@@ -1,0 +1,3 @@
+set,orders,lines,before_m,after_m,before_mean_order_m,after_mean_order_m,before_mean_line_m,after_mean_line_m,reduction_pct,shorter,equal,longer
+train,7,12,218.80,101.60,31.26,14.51,18.23,8.47,53.6,6,1,0
+holdout,3,5,82.40,46.00,27.47,15.33,16.48,9.20,44.2,2,0,1

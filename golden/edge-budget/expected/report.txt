@@ -1,0 +1,16 @@
+Budget plan (SLT012, --max-moves 1)
+Parameters: pitch 300 cm, bay 120 cm, front 300 cm, train share 0.5
+Travel model: return routing from the dock (0,0) along the front cross aisle: distance = 2*X + 2*sum(deepest y per visited aisle)
+Checks:
+  SLT001 WARNING: COLD item DEMO-2003 is on AMB location A02-B01 (the optimizer fixes it)
+  SLT001 WARNING: COLD item DEMO-2004 is on AMB location A01-B03 (locked, not fixed)
+  SLT003 WARNING: 1 order line(s) with unknown item skipped: DEMO-9999
+  SLT006 WARNING: item DEMO-2006 has no current slot (unslotted)
+Simulation (holdout orders were not used by the optimizer):
+  set      orders  before m/order  after m/order  reduction %
+  train         4           15.90          18.90        -18.9
+  holdout       4           21.90          21.90          0.0
+Moved items: 1
+Not placed (budget too small): DEMO-2006
+Largest moves by train_lines:
+  DEMO-2003   A02-B01 -> A04-B01  lines    1  BUDGET

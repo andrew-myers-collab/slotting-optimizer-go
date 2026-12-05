@@ -1,0 +1,9 @@
+demo_out/
+out/
+*.exe
+*.test
+*.wasm
+*.out
+.idea/
+.vscode/
+.DS_Store

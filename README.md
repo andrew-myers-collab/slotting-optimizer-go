@@ -1,5 +1,7 @@
 # slotting-optimizer-go
 
+[![ci](https://github.com/andrew-myers-collab/slotting-optimizer-go/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/slotting-optimizer-go/actions/workflows/ci.yml)
+
 A Go port of the Python project `slotting-optimizer`. Same rules, same rule IDs, same rounding, same exit codes, and the same output files on the same synthetic data.
 
 ## Problem
